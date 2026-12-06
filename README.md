@@ -41,6 +41,21 @@
 - 가격은 영상 제작 시점 기준이며, 변동 안내 문구를 함께 둡니다.
 - 개인정보(실명·연락처·이메일)는 페이지와 저장소 어디에도 넣지 않습니다.
 
+## 배포
+
+현재 라이브 주소: https://jyjmessi.github.io/ammora-swap/manwon/
+
+2026-12-06 기준, 이 GitHub 연결은 저장소 생성·Pages 설정 권한이 없어 **Pages가 이미 켜져 있는 `jyjmessi/ammora-swap` 저장소의 `gh-pages` 브랜치 `/manwon/` 폴더**로 배포했습니다. (루트 파일은 건드리지 않음)
+
+```bash
+git clone --branch gh-pages --depth 1 https://github.com/jyjmessi/ammora-swap.git
+cd ammora-swap && mkdir -p manwon
+cp -r <이 폴더>/index.html <이 폴더>/assets manwon/
+git add manwon && git commit -m "Update 만원의 본전 추천템 모음" && git push origin gh-pages
+```
+
+주의: `ammora-swap`을 다시 배포하면 `/manwon/` 폴더가 지워질 수 있습니다. 그때는 위 명령으로 다시 올리면 됩니다. 영구 주소로 옮기려면 `manwon-pick` 저장소를 만들어 `https://jyjmessi.github.io/manwon-pick/` 로 배포하고, 쿠팡 파트너스 채널 URL도 함께 바꿔 주세요.
+
 ## 라이선스
 
 페이지 코드는 자유롭게 사용하되, 상품 이미지·상표는 각 권리자에게 있습니다.
